@@ -22,7 +22,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone <repository-url>
+git clone git@github.com:hankmor/google-recaptcha-auto.git
 cd google-recaptcha-auto
 ```
 
@@ -59,6 +59,12 @@ uv sync
    ```bash
    python main.py
    ```
+   
+如果使用 uv, 则直接运行即可, 虚拟环境会自动激活:
+
+```
+uv run main.py
+```
 
 3. **按提示输入**：
 
